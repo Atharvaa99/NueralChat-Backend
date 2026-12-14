@@ -5,8 +5,8 @@ const client = new Groq({
 });
 
 const MODELS = {
-    llama3: 'llama-3.3-70b-versatile',      
-    llama3fast: 'llama-3.1-8b-instant'    
+    llama3: 'openai/gpt-oss-120b',      
+    llama3fast: 'openai/gpt-oss-20b'    
 }
 
 async function modelResponse(model,messages) {
